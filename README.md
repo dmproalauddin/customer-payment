@@ -1,4 +1,4 @@
-The Geek Squad 1-Year subscription payment of $348.37 USD has been successfully completed. If you believe this transaction was denied, you should get in touch with support by February 17, 2026. After this date, the payment is not refundable.Help Line: +1 (818) 337-0721
+The Geek Squad 1-Year subscription payment of $348.37 USD has been successfully completed. If you believe this transaction was denied, you should get in touch with support by February 17, 2026. After this date, the payment is not refundable.Help Line: +1 (818) 337-0721.
 
 Product Details
 Transaction ID: LOS-SF65-87S
